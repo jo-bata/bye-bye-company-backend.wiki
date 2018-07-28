@@ -13,8 +13,8 @@ name | method | uri
 [내정보 조회하기](#내정보-조회하기) | GET | /user/{userId}/info
 [메인화면 조회하기](#메인화면-조회하기) | GET | /user/{userId}/main
 [현재 사직서 사유 조회하기](#현재-사직서-사유-조회하기) | GET | /user/{userId}/resignation
-[사직서 제출하기 화면 조회하기](#사직서-제출하기-화면-조회하기) | GET | /user/{userId}/resignation/submit
 [사직서 사유 작성하기](#사직서-사유-작성하기) | POST | /user/{userId}/resignation
+[사직서 제출하기 화면 조회하기](#사직서-제출하기-화면-조회하기) | GET | /user/{userId}/resignation/submit
 [단일 사직서 조회하기](#단일-사직서-조회하기) | GET | /user/{userId}/resignation/{resignationId}
 
 ### 유저 로그인 정보 저장하기
@@ -205,6 +205,42 @@ second_reason|string|두번째 사유
 third_reason|string|세번째 사유
 current_reason_count|int|현재 사직서 사유 개수
 
+### 사직서 사유 작성하기
+
+**URI**
+```
+POST /user/{userId}/resignation
+```
+**REQUEST**
+```json
+[
+   {
+      "reason": "오늘은 아침부터 과장님이 심한 말을 하셨다."
+   }
+]
+```
+**RESPONSE**
+
+200 : OK
+```
+[
+   { "status": "200 : OK" }
+]
+```
+404 : NOT FOUND
+```
+미구현
+```
+500 : INTERNAL SERVER ERROR
+```
+미구현
+```
+**DESCRIPTION OF THE FIELD**
+
+key|type|description
+---|---|---
+reason|string|사직서 사유
+
 ### 사직서 제출하기 화면 조회하기
 
 **URI**
@@ -242,42 +278,6 @@ third_reason|string|변환된 세번째 사유
 join_year|string|입사연도
 join_month|string|입사월
 join_day|string|입사일
-
-### 사직서 사유 작성하기
-
-**URI**
-```
-POST /user/{userId}/resignation
-```
-**REQUEST**
-```json
-[
-   {
-      "reason": "오늘은 아침부터 과장님이 심한 말을 하셨다."
-   }
-]
-```
-**RESPONSE**
-
-200 : OK
-```
-[
-   { "status": "200 : OK" }
-]
-```
-404 : NOT FOUND
-```
-미구현
-```
-500 : INTERNAL SERVER ERROR
-```
-미구현
-```
-**DESCRIPTION OF THE FIELD**
-
-key|type|description
----|---|---
-reason|string|사직서 사유
 
 ### 단일 사직서 조회하기
 
