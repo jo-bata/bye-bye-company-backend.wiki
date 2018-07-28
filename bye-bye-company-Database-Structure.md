@@ -50,6 +50,6 @@ reason|VARCHAR(255)|보통의 사직사유| |ㅇ|
 ### keyword_dictionary
 column|datatype|description|PK|NN|AI
 ---|---|---|---|---|---
-id|INT(11)|키워드 id|ㅇ|ㅇ|ㅇ
+id|INT(11)|키워드 id|ㅇ|ㅇ|
 reason_id|INT(11)|보통의 사직사유 id| |ㅇ|
 keyword|VARCHAR(255)|키워드 내용| | |
