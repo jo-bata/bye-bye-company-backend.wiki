@@ -30,14 +30,20 @@ body 없음
 **RESPONSE**
 
 로그인 성공시
-```
-"Successful Login !"
+```json
+{ "userId": "889870181" }
 ```
 
 로그인 실패시
 ```
 "Login Failed !"
 ```
+
+**DESCRIPTION OF THE FIELD**
+
+key|type|description
+---|---|---
+userId|string|카카오톡 유저 id(토큰)
 
 ### 내정보 작성하기
 
