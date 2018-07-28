@@ -7,7 +7,7 @@ name | description
 [users_info](#users_info) | 유저정보
 [resignations](#resignations) | 사직서정보
 [resignation_reasons](#resignation_reasons) | 보통의 사직사유
-[keyword_dictionary](#keyWord_dictionary) | 사유별 키워드 사전
+[keyword_dictionary](#keyword_dictionary) | 사유별 키워드 사전
 
 ### users
 column|datatype|description|PK|NN|AI
