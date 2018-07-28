@@ -12,6 +12,8 @@ name | method | uri
 [내정보 작성하기](#내정보-작성하기) | POST | /user/{userId}/info
 [내정보 조회하기](#내정보-조회하기) | GET | /user/{userId}/info
 [메인화면 조회하기](#메인화면-조회하기) | GET | /user/{userId}/main
+[사직서 사유 작성하기](#사직서-사유-작성하기) | POST | /user/{userId}/resignation
+[단일 사직서 조회하기](#단일-사직서-조회하기) | GET | /user/{userId}/resignation/{resignationId}
 
 ### kakao 로그인
 
@@ -168,3 +170,75 @@ first_reason|string|첫번째 사유
 second_reason|string|두번째 사유
 third_reason|string|세번째 사유
 date|string|사직서 작성 일자
+
+### 사직서 사유 작성하기
+
+**URI**
+```
+POST /user/{userId}/resignation
+```
+**REQUEST**
+```json
+[
+   {
+      "reason": "오늘은 아침부터 과장님이 심한 말을 하셨다."
+   }
+]
+```
+**RESPONSE**
+
+200 : OK
+```
+[
+   { "status": "200 : OK" }
+]
+```
+404 : NOT FOUND
+```
+미구현
+```
+500 : INTERNAL SERVER ERROR
+```
+미구현
+```
+**DESCRIPTION OF THE FIELD**
+
+key|type|description
+---|---|---
+reason|string|사직서 사유
+
+### 단일 사직서 조회하기
+
+**URI**
+```
+GET /user/{userId}/resignation/{resignationId}
+```
+**REQUEST**
+```
+body 없음
+```
+**RESPONSE**
+```json
+[
+   {
+      "before_first_reason": "변환 전 첫번째 사유입니다.",
+      "before_second_reason": "변환 전 두번째 사유입니다.",
+      "before_third_reason": "변환 전 세번째 사유입니다.",
+      "after_first_reason": "변환 후 첫번째 사유입니다.",
+      "after_second_reason": "변환 후 첫번째 사유입니다.",
+      "after_third_reason": "변환 후 첫번째 사유입니다.",
+      "date": "2018-07-28"
+   }
+]
+```
+**DESCRIPTION OF THE FIELD**
+
+key|type|description
+---|---|---
+before_first_reason|string|변환 전 첫번째 사유
+before_second_reason|string|변환 전 두번째 사유
+before_third_reason|string|변환 전 세번째 사유
+after_first_reason|string|변환 후 첫번째 사유
+after_second_reason|string|변환 후 두번째 사유
+after_third_reason|string|변환 후 세번째 사유
+date|string|사직서 작성일자
