@@ -214,7 +214,6 @@ body 없음
 **RESPONSE**
 ```json
 {
-   "company_name": "오프널",
    "department": "개발팀",
    "position": "개발자",
    "name": "홍길동",
@@ -230,7 +229,6 @@ body 없음
 
 key|type|description
 ---|---|---
-company_name|string|회사명
 department|string|소속
 position|string|지위
 name|string|이름
