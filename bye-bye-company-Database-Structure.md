@@ -7,6 +7,7 @@ name | description
 [users_info](#users_info) | 유저정보
 [resignations](#resignations) | 사직서정보
 [resignation_reasons](#resignation_reasons) | 보통의 사직사유
+[keyword_dictionary](#keyWord_dictionary) | 사유별 키워드 사전
 
 ### users
 column|datatype|description|PK|NN|AI
@@ -45,3 +46,10 @@ column|datatype|description|PK|NN|AI
 ---|---|---|---|---|---
 id|INT(11)|보통의 사직사유 id|ㅇ|ㅇ|ㅇ
 reason|VARCHAR(255)|보통의 사직사유| |ㅇ|
+
+### keyword_dictionary
+column|datatype|description|PK|NN|AI
+---|---|---|---|---|---
+id|INT(11)|키워드 id|ㅇ|ㅇ|ㅇ
+reason_id|INT(11)|보통의 사직사유 id| |ㅇ|
+keyword|VARCHAR(255)|키워드 내용| | |
