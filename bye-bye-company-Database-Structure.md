@@ -43,5 +43,5 @@ date|VARCHAR(255)|사직서 작성일자| | |
 ### resignation_reasons
 column|datatype|description|PK|NN|AI
 ---|---|---|---|---|---
-id|VARCHAR(255)|보통의 사직사유 id|ㅇ|ㅇ|ㅇ
+id|INT(11)|보통의 사직사유 id|ㅇ|ㅇ|ㅇ
 reason|VARCHAR(255)|보통의 사직사유| |ㅇ|
