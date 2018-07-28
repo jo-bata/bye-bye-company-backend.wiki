@@ -8,7 +8,7 @@
 
 name | method | uri
 --- | --- | ---
-[kakao 로그인](#kakao-로그인) | GET | /auth/login/kakao
+[유저 로그인 정보 저장하기](#유저-로그인-정보-저장하기) | POST | /auth/register
 [내정보 작성하기](#내정보-작성하기) | POST | /user/{userId}/info
 [내정보 조회하기](#내정보-조회하기) | GET | /user/{userId}/info
 [메인화면 조회하기](#메인화면-조회하기) | GET | /user/{userId}/main
@@ -17,33 +17,40 @@ name | method | uri
 [사직서 사유 작성하기](#사직서-사유-작성하기) | POST | /user/{userId}/resignation
 [단일 사직서 조회하기](#단일-사직서-조회하기) | GET | /user/{userId}/resignation/{resignationId}
 
-### kakao 로그인
+### 유저 로그인 정보 저장하기
 
 **URI**
 ```
-GET /auth/login/kakao
+POST /auth/register
 ```
 **REQUEST**
-```
-body 없음
+```json
+{
+   "id": "889870181",
+   "name": "홍길동
+}
+
 ```
 **RESPONSE**
-
-로그인 성공시
-```json
-{ "userId": "889870181" }
+200 : OK
 ```
-
-로그인 실패시
+{ "status": "200 : OK" }
 ```
-"Login Failed !"
+404 : NOT FOUND
+```
+미구현
+```
+500 : INTERNAL SERVER ERROR
+```
+미구현
 ```
 
 **DESCRIPTION OF THE FIELD**
 
 key|type|description
 ---|---|---
-userId|string|카카오톡 유저 id(토큰)
+id|string|카카오톡 유저 id
+name|string|카카오톡 유저명
 
 ### 내정보 작성하기
 
