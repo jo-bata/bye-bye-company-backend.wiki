@@ -13,6 +13,7 @@ name | method | uri
 [내정보 조회하기](#내정보-조회하기) | GET | /user/{userId}/info
 [메인화면 조회하기](#메인화면-조회하기) | GET | /user/{userId}/main
 [현재 사직서 사유 조회하기](#현재-사직서-사유-조회하기) | GET | /user/{userId}/resignation
+[사직서 제출하기 화면 조회하기](#사직서-제출하기-화면-조회하기) | GET | /user/{userId}/resignation/submit
 [사직서 사유 작성하기](#사직서-사유-작성하기) | POST | /user/{userId}/resignation
 [단일 사직서 조회하기](#단일-사직서-조회하기) | GET | /user/{userId}/resignation/{resignationId}
 
@@ -197,6 +198,34 @@ key|type|description
 ---|---|---
 first_reason|string|첫번째 사유
 second_reason|string|두번째 사유
+
+### 사직서 제출하기 화면 조회하기
+
+**URI**
+```
+GET /user/{userId}/resignation/submit
+```
+**REQUEST**
+```
+body 없음
+```
+**RESPONSE**
+```json
+[
+   {
+      "first_reason": "변환된 첫번째 사유입니다.",
+      "second_reason": "변환된 두번째 사유입니다.",
+      "third_reason": "변환된 세번째 사유입니다."
+   }
+]
+```
+**DESCRIPTION OF THE FIELD**
+
+key|type|description
+---|---|---
+first_reason|string|변환된 첫번째 사유
+second_reason|string|변환된 두번째 사유
+third_reason|string|변환된 세번째 사유
 
 ### 사직서 사유 작성하기
 
