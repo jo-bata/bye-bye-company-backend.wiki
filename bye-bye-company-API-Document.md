@@ -11,6 +11,7 @@ name | method | uri
 [kakao 로그인](#kakao-로그인) | GET | /auth/login/kakao
 [내정보 작성하기](#내정보-작성하기) | POST | /user/{userId}/info
 [내정보 조회하기](#내정보-조회하기) | GET | /user/{userId}/info
+[메인화면 조회하기](#메인화면-조회하기) | GET | /user/{userId}/main
 
 ### kakao 로그인
 
@@ -117,3 +118,53 @@ company_name|string|회사명
 department|string|소속
 position|string|직위
 max_reason|int|사직사유 최대 개수
+
+### 메인화면 조회하기
+
+**URI**
+```
+GET /user/{userId}/main
+```
+**REQUEST**
+```
+body 없음
+```
+**RESPONSE**
+```json
+[
+   {
+      "company_name": "NHN",
+      "attendance_day": 45,
+      "current_reason_count": 1,
+      "resignation": [
+                        {
+                           "resignation_id": 1,
+                           "first_reason": "가나다라",
+                           "second_reason": "마바사아",
+                           "third_reason": "자차카타파하",
+                           "date": "2018-07-27"
+                        },
+                        {
+                           "resignation_id": 2,
+                           "first_reason": "abcde",
+                           "second_reason": "fghij",
+                           "third_reason": "klmno",
+                           "date": "2018-07-28"
+                        }
+                     ]
+   }
+]
+```
+**DESCRIPTION OF THE FIELD**
+
+key|type|description
+---|---|---
+company_name|string|회사명
+attendance_day|string|현재까지 근무일수
+current_reason_count|string|현재 사직서 사유 개수
+resignation|array|사직서
+resignation_id|int|사직서 id
+first_reason|string|첫번째 사유
+second_reason|string|두번째 사유
+third_reason|string|세번째 사유
+date|string|사직서 작성 일자
