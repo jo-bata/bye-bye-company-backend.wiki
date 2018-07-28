@@ -27,7 +27,7 @@ POST /auth/register
 ```json
 {
    "id": "889870181",
-   "name": "홍길동
+   "name": "홍길동"
 }
 
 ```
