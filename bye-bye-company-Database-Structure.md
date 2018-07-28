@@ -39,7 +39,7 @@ resignation_num|INT(11)|작성한 사직서 개수| |ㅇ|
 column|datatype|description|PK|NN|AI
 ---|---|---|---|---|---
 user_id|VARCHAR(255)|유저 로그인 id|ㅇ|ㅇ|
-resignation_id|VARCHAR(255)|사직서 id (PK)|ㅇ|ㅇ|
+resignation_id|VARCHAR(255)|사직서 id (PK)|ㅇ|ㅇ|ㅇ
 before_first_reason|VARCHAR(255)|변경 전 첫번째 사유| | |
 before_second_reason|VARCHAR(255)|변경 전 두번째 사유| | |
 before_third_reason|VARCHAR(255)|변경 전 세번째 사유| | |
