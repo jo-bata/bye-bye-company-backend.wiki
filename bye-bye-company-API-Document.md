@@ -191,7 +191,8 @@ body 없음
 ```json
 {
    "first_reason": "첫번째 사유입니다.",
-   "second_reason": "두번째 사유입니다."
+   "second_reason": "두번째 사유입니다.",
+   "third_reason": ""
 }
 ```
 **DESCRIPTION OF THE FIELD**
@@ -200,6 +201,7 @@ key|type|description
 ---|---|---
 first_reason|string|첫번째 사유
 second_reason|string|두번째 사유
+third_reason|string|세번째 사유
 
 ### 사직서 제출하기 화면 조회하기
 
