@@ -10,7 +10,7 @@ name | method | uri
 --- | --- | ---
 [kakao 로그인](#kakao-로그인) | GET | /auth/login/kakao
 
-### 월별 급여 정보 가져오기
+### kakao 로그인
 
 **URI**
 ```
