@@ -53,25 +53,20 @@ POST /user/{userId}/info
 ```
 **REQUEST**
 ```json
-[
-   {
-      "join_year": "2018",
-      "join_month": "07",
-      "join_day": "28",
-      "company_name": "오프널",
-      "department": "개발팀",
-      "position": "개발자",
-      "max_reason": 3
-   }
-]
+{
+   "join_year": "2018",
+   "join_month": "07",
+   "join_day": "28",
+   "company_name": "오프널",
+   "department": "개발팀",
+   "position": "개발자"
+}
 ```
 **RESPONSE**
 
 200 : OK
 ```
-[
-   { "status": "200 : OK" }
-]
+{ "status": "200 : OK" }
 ```
 404 : NOT FOUND
 ```
@@ -105,17 +100,15 @@ body 없음
 ```
 **RESPONSE**
 ```json
-[
-   {
-      "join_year": "2018",
-      "join_month": "07",
-      "join_day": "28",
-      "company_name": "오프널",
-      "department": "개발팀",
-      "position": "개발자",
-      "max_reason": 3
-   }
-]
+{
+   "join_year": "2018",
+   "join_month": "07",
+   "join_day": "28",
+   "company_name": "오프널",
+   "department": "개발팀",
+   "position": "개발자",
+   "resignation_num": 1
+}
 ```
 **DESCRIPTION OF THE FIELD**
 
@@ -127,7 +120,7 @@ join_day|string|입사일
 company_name|string|회사명
 department|string|소속
 position|string|직위
-max_reason|int|사직사유 최대 개수
+resignation_num|int|작성한 사직서 개수
 
 ### 메인화면 조회하기
 
@@ -141,29 +134,27 @@ body 없음
 ```
 **RESPONSE**
 ```json
-[
-   {
-      "company_name": "NHN",
-      "attendance_day": 45,
-      "current_reason_count": 1,
-      "resignation": [
-                        {
-                           "resignation_id": 1,
-                           "first_reason": "가나다라",
-                           "second_reason": "마바사아",
-                           "third_reason": "자차카타파하",
-                           "date": "2018-07-27"
-                        },
-                        {
-                           "resignation_id": 2,
-                           "first_reason": "abcde",
-                           "second_reason": "fghij",
-                           "third_reason": "klmno",
-                           "date": "2018-07-28"
-                        }
-                     ]
-   }
-]
+{
+   "company_name": "NHN",
+   "attendance_day": 45,
+   "current_reason_count": 1,
+   "resignation": [
+                     {
+                        "resignation_id": 1,
+                        "first_reason": "가나다라",
+                        "second_reason": "마바사아",
+                        "third_reason": "자차카타파하",
+                        "date": "2018-07-27"
+                     },
+                     {
+                        "resignation_id": 2,
+                        "first_reason": "abcde",
+                        "second_reason": "fghij",
+                        "third_reason": "klmno",
+                        "date": "2018-07-28"
+                     }
+                  ]
+}
 ```
 **DESCRIPTION OF THE FIELD**
 
@@ -191,12 +182,10 @@ body 없음
 ```
 **RESPONSE**
 ```json
-[
-   {
-      "first_reason": "첫번째 사유입니다.",
-      "second_reason": "두번째 사유입니다."
-   }
-]
+{
+   "first_reason": "첫번째 사유입니다.",
+   "second_reason": "두번째 사유입니다."
+}
 ```
 **DESCRIPTION OF THE FIELD**
 
@@ -217,21 +206,33 @@ body 없음
 ```
 **RESPONSE**
 ```json
-[
-   {
-      "first_reason": "변환된 첫번째 사유입니다.",
-      "second_reason": "변환된 두번째 사유입니다.",
-      "third_reason": "변환된 세번째 사유입니다."
-   }
-]
+{
+   "company_name": "오프널",
+   "department": "개발팀",
+   "position": "개발자",
+   "name": "홍길동",
+   "first_reason": "변환된 첫번째 사유입니다.",
+   "second_reason": "변환된 두번째 사유입니다.",
+   "third_reason": "변환된 세번째 사유입니다.",
+   "join_year": "2018",
+   "join_month": "07",
+   "join_day": "28"
+}
 ```
 **DESCRIPTION OF THE FIELD**
 
 key|type|description
 ---|---|---
+company_name|string|회사명
+department|string|소속
+position|string|지위
+name|string|이름
 first_reason|string|변환된 첫번째 사유
 second_reason|string|변환된 두번째 사유
 third_reason|string|변환된 세번째 사유
+join_year|string|입사연도
+join_month|string|입사월
+join_day|string|입사일
 
 ### 사직서 사유 작성하기
 
@@ -287,8 +288,8 @@ body 없음
       "before_second_reason": "변환 전 두번째 사유입니다.",
       "before_third_reason": "변환 전 세번째 사유입니다.",
       "after_first_reason": "변환 후 첫번째 사유입니다.",
-      "after_second_reason": "변환 후 첫번째 사유입니다.",
-      "after_third_reason": "변환 후 첫번째 사유입니다.",
+      "after_second_reason": "변환 후 두번째 사유입니다.",
+      "after_third_reason": "변환 후 세번째 사유입니다.",
       "date": "2018-07-28"
    }
 ]
