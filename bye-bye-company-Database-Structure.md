@@ -6,6 +6,7 @@ name | description
 [users](#users) | 유저의 로그인 정보
 [users_info](#users_info) | 유저정보
 [resignations](#resignations) | 사직서정보
+[resignations_reason](#resignations_reason) | 보통의 사직사유
 
 ### users
 column|datatype|description|PK|NN|AI
@@ -38,3 +39,9 @@ after_second_reason|VARCHAR(255)|변경 후 두번째 사유| | |
 after_third_reason|VARCHAR(255)|변경 후 세번째 사유| | |
 reason_num|INT(11)|사유 개수| |ㅇ|
 date|VARCHAR(255)|사직서 작성일자| | |
+
+### resignations_reason
+column|datatype|description|PK|NN|AI
+---|---|---|---|---|---
+id|VARCHAR(255)|보통의 사직사유 id|ㅇ|ㅇ|ㅇ
+reason|VARCHAR(255)|보통의 사직사유| |ㅇ|
