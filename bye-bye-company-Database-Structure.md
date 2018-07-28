@@ -3,25 +3,15 @@
 ## tables
 name | description
 --- | ---
-[sessions](#sessions) | 세션정보
 [users](#users) | 유저의 로그인 정보
 [users_info](#users_info) | 유저정보
 [resignations](#resignations) | 사직서정보
-
-### sessions
-column|datatype|description|PK|NN|AI
----|---|---|---|---|---
-session_id|VARCHAR(255)|세션 id|ㅇ|ㅇ|
-expires|INT(11)|세션 만료 시간| |ㅇ|
-data|TEXT|세션 데이터| |ㅇ|
-
 
 ### users
 column|datatype|description|PK|NN|AI
 ---|---|---|---|---|---
 id|VARCHAR(255)|유저 로그인 id|ㅇ|ㅇ|
 name|VARCHAR(255)|유저명| |ㅇ|
-provider|VARCHAR(255)|로그인 수단(kakao/facebook/...)| |ㅇ|
 
 ### users_info
 column|datatype|description|PK|NN|AI
