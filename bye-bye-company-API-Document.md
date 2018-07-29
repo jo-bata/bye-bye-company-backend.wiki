@@ -190,6 +190,7 @@ body 없음
 **RESPONSE**
 ```json
 {
+   "resignation_id": 1,
    "first_reason": "첫번째 사유입니다.",
    "second_reason": "두번째 사유입니다.",
    "third_reason": "",
@@ -200,6 +201,7 @@ body 없음
 
 key|type|description
 ---|---|---
+resignation_id|int|사직서 id
 first_reason|string|첫번째 사유
 second_reason|string|두번째 사유
 third_reason|string|세번째 사유
